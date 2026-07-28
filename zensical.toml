@@ -18,7 +18,6 @@ nav = [
     "blog/posts/multiple-git-account.md",
     "blog/posts/prometheus-guide.md",
     "blog/posts/use-windows-as-linux.md",
-    "blog/posts/uuid.md",
     "blog/posts/website-caddy-hugo-filebrowser.md",
   ] },
   { "关于我" = "about.md" },

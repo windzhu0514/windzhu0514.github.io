@@ -16,7 +16,7 @@
 - 将现有 Markdown 扩展改写为 TOML 表，并将 Emoji 的实现引用切换为
   `zensical.extensions.emoji.twemoji` 与 `zensical.extensions.emoji.to_svg`。
 - 使用显式导航列出主页、博客首页、现有文章和关于页面，确保移除 Blog 插件后
-  文章仍可从站点导航访问。规划文档不加入导航。
+ 文章仍可从站点导航访问。规划与实施文档必须移出 `docs/` 发布源目录，且不加入导航。
 
 ## 内容与路由
 
@@ -36,6 +36,9 @@ GitHub Actions 改用 GitHub Pages 官方 Artifact 流程：
 
 工作流只申请 `contents: read`、`pages: write` 和 `id-token: write` 权限，不再写入
 `gh-pages` 分支，也不保留 MkDocs 缓存。
+
+仓库 GitHub Pages 来源必须先设为 `build_type=workflow`，通过 GitHub Pages API
+确认后，Artifact/Deploy 工作流才能接管发布。
 
 ## 验证
 

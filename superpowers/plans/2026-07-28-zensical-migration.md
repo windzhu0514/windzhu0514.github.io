@@ -16,6 +16,9 @@
 - 不实现分页、归档、RSS、分类页或标签页。
 - 使用 Zensical 默认的 `modern` 主题。
 - CI 固定安装 `zensical==0.0.51`。
+- 仓库 GitHub Pages 来源必须为 `build_type=workflow`；在 Artifact/Deploy 工作流接管前，
+  通过 GitHub Pages API 验证该设置。
+- 规划和实施文档不放在 `docs/` 发布源目录下，以免被构建为公开页面。
 
 ## File Map
 
@@ -298,7 +301,7 @@ Run:
 failed=0
 while IFS= read -r source; do
   relative="${source#docs/}"
-  if [[ "$relative" == */index.md ]]; then
+  if [[ "$relative" == "index.md" || "$relative" == */index.md ]]; then
     output="site/${relative%.md}.html"
   else
     output="site/${relative%.md}/index.html"
