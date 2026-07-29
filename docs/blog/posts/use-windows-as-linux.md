@@ -6,6 +6,7 @@ categories: ["开发环境"]
 ---
 
 ## 需求
+
 如果你有一台闲置的PC，而且安装了win10或win11，又想把这台PC当做linux服务用，比如做开发机、跑服务。
 
 <!-- more -->
@@ -49,61 +50,76 @@ wsl2和wsl1区别详见 [比较 WSL 1 和 WSL 2](https://docs.microsoft.com/zh-c
 ## wsl安装启用ssh服务
 
 以下命令假设wsl使用`ubuntu`linux发行版
+
 1. 更新wsl的包库` apt update -y && apt upgrade -y`
+
 2. 安装`openssh-server`
-```sh
-# 搜索openssh-server
-$ apt search openssh-server
-Sorting... Done
-Full Text Search... Done
-openssh-server/focal-updates,now 1:8.2p1-4ubuntu0.3 amd64 [installed]
-  secure shell (SSH) server, for secure access from remote machines
-# 安装 openssh-server
-$ sudo apt install openssh-server 
-```
+   
+   ```sh
+   # 搜索openssh-server
+   $ apt search openssh-server
+   Sorting... Done
+   Full Text Search... Done
+   openssh-server/focal-updates,now 1:8.2p1-4ubuntu0.3 amd64 [installed]
+   secure shell (SSH) server, for secure access from remote machines
+   # 安装 openssh-server
+   $ sudo apt install openssh-server 
+   ```
+
 3. ssh服务配置调整
 
 配置文件路径为`/etc/ssh/sshd_config`，使用root权限打开文件进行对应修改，`sudo vim /etc/ssh/sshd_config`，如果使用配置默认值，直接进行第4步操作。
 
 4. 启动ssh服务
-```sh
-# 查看sshd服务状态
-sudo service ssh status
-# 启动sshd服务
-sudo service ssh start
-# 停止sshd服务
-sudo service ssh sttop
-# 重新启动sshd服务
-sudo service ssh restart
-```
+   
+   ```sh
+   # 查看sshd服务状态
+   sudo service ssh status
+   # 启动sshd服务
+   sudo service ssh start
+   # 停止sshd服务
+   sudo service ssh sttop
+   # 重新启动sshd服务
+   sudo service ssh restart
+   ```
+
 5. 设置wsl ssh服务开机启动
 
 wsl启动时，ssh服务默认不会自动开启，可以手动开启或配置为开机启动。
 
 - 添加wsl用户名为sudo用户，并设置不需要密码
+  
   1. `sudo visudo`打开`/etc/sudoers`文件
+  
   2. 添加以下修改
-  ```sh
-  root    ALL=(ALL:ALL) ALL
-  在上面一行下面添加
-  {wsl-username} ALL=(ALL:ALL) NOPASSWD:ALL
-  ```
+     
+     ```sh
+     root    ALL=(ALL:ALL) ALL
+     在上面一行下面添加
+     {wsl-username} ALL=(ALL:ALL) NOPASSWD:ALL
+     ```
+
 - 在windows系统新建文件`wsl-ssh-start.bat`
+
 - 写入以下命令`wsl sudo service ssh start`
+
 - Win+R打开`运行`，输入`shell:startup`打开启动文件夹，复制文件`wsl-ssh-start.bat`到该文件夹。
 
 ## 添加端口映射
+
 wsl的ip在windows系统每次重启后会发生改变，可以在每次重启后使用脚本获取wsl的ip并添加端口映射
 
 1. 新建文件`batch-add-portproxy.ps1`添加以下代码
-```sh
-# 添加wsl端口转发
-$wsl_ip = (wsl hostname -I).trim()
-Write-Host "WSL Machine IP: ""$wsl_ip"""
-netsh interface portproxy add v4tov4 listenport={对外端口} connectport={wsl-ssh-port} connectaddress=$wsl_ip
-```
+   
+   ```sh
+   # 添加wsl端口转发
+   $wsl_ip = (wsl hostname -I).trim()
+   Write-Host "WSL Machine IP: ""$wsl_ip"""
+   netsh interface portproxy add v4tov4 listenport={对外端口} connectport={wsl-ssh-port} connectaddress=$wsl_ip
+   ```
+
 2. 添加开机启动任务
-打开`任务计划程序`，左边列表里选择`任务计划程序库`，右键`创建基本任务`，填写任务名，下一步后选择`计算机启动时`,下一步选择`启动程序`，下一步选择脚本路径，下一步完成。
+   打开`任务计划程序`，左边列表里选择`任务计划程序库`，右键`创建基本任务`，填写任务名，下一步后选择`计算机启动时`,下一步选择`启动程序`，下一步选择脚本路径，下一步完成。
 
 ## 防火墙开放ssh服务的对外端口
 
@@ -125,17 +141,18 @@ ssh -p {对外端口} wsl-username@windows-ip
 ### wsl使用windows代理
 
 windows cmd运行`ipconfig`，找到本地IP地址，在wsl里设置代理
+
 ```sh
 export ALL_PROXY="http://{windows-ip}:{代理端口}"
 ```
 
 ### windows安装和启动ssh服务
-windows ssh安装和启用参照微软官方文档 [ OpenSSH 入门](https://docs.microsoft.com/zh-cn/windows-server/administration/openssh/openssh_install_firstuse)
 
+windows ssh安装和启用参照微软官方文档 [ OpenSSH 入门](https://docs.microsoft.com/zh-cn/windows-server/administration/openssh/openssh_install_firstuse)
 
 在 Windows 中，ssh服务的名称也是`sshd`， 默认从`%ProgramData%\ssh\sshd_config` 中读取配置数据，该文件相当于linux下sshd服务的配置文件·/etc/ssh/sshd_config`。可以修改文件配置ssh服务的端口，认证方式等。
 
-### 使用公钥访问windows ssh服务（非wsl）出现Permission denied 
+### 使用公钥访问windows ssh服务（非wsl）出现Permission denied
 
 ```sh
 $ ssh pc-win-ssh
@@ -147,6 +164,7 @@ ljc43026@10.181.24.27: Permission denied (publickey,keyboard-interactive).
 如果用户是[管理员用户](https://docs.microsoft.com/zh-cn/windows-server/administration/openssh/openssh_keymanagement#administrative-user)，客户端的公钥应该添加到`administrators_authorized_keys`，该文件路径为`%ProgramData%\ssh\administrators_authorized_keys`，并且此文件上的 ACL 需要配置为仅允许访问管理员和系统，设置方法参见[修复administrators_authorized_keys文件权限](https://github.com/PowerShell/Win32-OpenSSH/wiki/Security-protection-of-various-files-in-Win32-OpenSSH#administrators_authorized_keys)。
 
 ## 参考资料
+
 > - [适用于 Linux 的 Windows 子系统文档](https://docs.microsoft.com/zh-cn/windows/wsl/)
 > - [解决访问windows ssh服务出现Permission denied](https://github.com/PowerShell/Win32-OpenSSH/issues/1617#issuecomment-637910492)
 > - [修复 administrators_authorized_keys  文件的权限](https://github.com/PowerShell/Win32-OpenSSH/wiki/Security-protection-of-various-files-in-Win32-OpenSSH#administrators_authorized_keys)

@@ -69,51 +69,51 @@ $ godoc -h
 usage: godoc -http=localhost:6060 
   -goroot string
         Go root directory (default "/usr/local/go") 
-		// go安装目录
+        // go安装目录
   -http string
         HTTP service address (default "localhost:6060") 
-		// HTTP服务地址 :6060
+        // HTTP服务地址 :6060
   -index
         enable search index 
-		// 启用全文搜索索引，支持搜索
+        // 启用全文搜索索引，支持搜索
   -index_files string
         glob pattern specifying index files; if not empty, the index is read from these files in sorted order
-		// glob模式指定索引信息保存的位置，索引建立后会写入这些文件；如果不为空，启动时按文件名增序读取索引信息
+        // glob模式指定索引信息保存的位置，索引建立后会写入这些文件；如果不为空，启动时按文件名增序读取索引信息
   -index_interval duration
         interval of indexing; 0 for default (5m), negative to only index once at startup
-		// 索引更新间隔。不设置默认为5分钟，负值表示只在启动时更新。
+        // 索引更新间隔。不设置默认为5分钟，负值表示只在启动时更新。
   -index_throttle float
         index throttle value; 0.0 = no time allocated, 1.0 = full throttle (default 0.75)
-		// 控制索引建立的速度；范围为[0,1]，默认为0.75；避免占用过高的CPU
+        // 控制索引建立的速度；范围为[0,1]，默认为0.75；避免占用过高的CPU
   -links
         link identifiers to their declarations (default true)
-		// 为标识符（变量、结构体、基础数据类型、函数接收器、函数参数和返回值）生成跳转到声明的链接
+        // 为标识符（变量、结构体、基础数据类型、函数接收器、函数参数和返回值）生成跳转到声明的链接
   -maxresults int
         maximum number of full text search results shown (default 10000) 
-		// 展示的全文搜索结果最大数量
+        // 展示的全文搜索结果最大数量
   -notes string
         regular expression matching note markers to show (default "BUG")
-		// 匹配注释标记的正则表达式，MARKER(uid)
+        // 匹配注释标记的正则表达式，MARKER(uid)
   -play
         enable playground 
-		// 启用playground，向https://play.golang.org服务发送代码
+        // 启用playground，向https://play.golang.org服务发送代码
   -templates string
         load templates/JS/CSS from disk in this directory
-		// 指定templates/JS/CSS加载的目录，默认使用打包到程序里的文件
+        // 指定templates/JS/CSS加载的目录，默认使用打包到程序里的文件
   -timestamps
         show timestamps with directory listings 
-		// 显示目录的索引更新时间
-		// Last update: 2024-08-06 15:57:05.065391466 +0800 CST m=+0.105469304
+        // 显示目录的索引更新时间
+        // Last update: 2024-08-06 15:57:05.065391466 +0800 CST m=+0.105469304
   -url string
         print HTML for named URL
-		// 在控制台打印该地址返回的网页内容然后退出程序
+        // 在控制台打印该地址返回的网页内容然后退出程序
   -v    verbose mode // 输出详细日志
   -write_index
         write index to a file; the file name must be specified with -index_files
-		// 把索引信息写入文件；由index_files指定写入的文件名
+        // 把索引信息写入文件；由index_files指定写入的文件名
   -zip string
         zip file providing the file system to serve; disabled if empty
-		// 使用zip文件文件系统，为空则使用默认文件系统
+        // 使用zip文件文件系统，为空则使用默认文件系统
 ```
 
 ## pkgsite
@@ -159,39 +159,39 @@ go install golang.org/x/pkgsite/cmd/pkgsite@latest
 $ pkgsite -h                
 usage: pkgsite [flags] [PATHS ...]
     where each PATHS is a single path or a comma-separated list
-	# PATHS 是单个路径或逗号分隔的路径列表。代表要生成文档的模块路径
+    # PATHS 是单个路径或逗号分隔的路径列表。代表要生成文档的模块路径
     (default is current directory if neither -cache nor -proxy is provided)
-	# 如果-cache和-proxy都不设置，默认是当前目录
+    # 如果-cache和-proxy都不设置，默认是当前目录
   -cache
         fetch from the module cache
-		# 从本地模块缓存中加载模块
+        # 从本地模块缓存中加载模块
   -cachedir go env GOMODCACHE
         module cache directory (defaults to go env GOMODCACHE)
-		# 模块缓存目录
+        # 模块缓存目录
   -dev
         enable developer mode (reload templates on each page load, serve non-minified JS/CSS, etc.)
-		# 开发者模式，用于网站开发调试。页面每次加载时都重新加载母版文件，返回未压缩的JS/CSS文件
+        # 开发者模式，用于网站开发调试。页面每次加载时都重新加载母版文件，返回未压缩的JS/CSS文件
   -gopath_mode
         assume that local modules' Paths are relative to GOPATH/src
- 		# 在GOPATH/src目录下查找模块
+         # 在GOPATH/src目录下查找模块
   -gorepo string
         path to Go repo on local filesystem
-		# 本地go仓库目录，通常可以用本地go安装目录，$GOROOT
+        # 本地go仓库目录，通常可以用本地go安装目录，$GOROOT
   -http string
         HTTP service address to listen for incoming requests on (default "localhost:8080")
-		# 文档服务的http服务监听地址
+        # 文档服务的http服务监听地址
   -list
         for each path, serve all modules in build list (default true)
-		# 生成编译列表里的所有包的文档（编译列表：go build时编译的所有包及模块和模块的依赖包）
+        # 生成编译列表里的所有包的文档（编译列表：go build时编译的所有包及模块和模块的依赖包）
   -open
         open a browser window to the server's address
-		# 自动在浏览器中打开文档页面
+        # 自动在浏览器中打开文档页面
   -proxy
         fetch from GOPROXY if not found locally
-		# 从GOPROXY环境变量设置的go包代理（https://goproxy.cn/、https://goproxy.io/）拉取包，不再从本地查找
+        # 从GOPROXY环境变量设置的go包代理（https://goproxy.cn/、https://goproxy.io/）拉取包，不再从本地查找
   -static string
         path to folder containing static files served (default "static")
-		# 自定义静态文件路径
+        # 自定义静态文件路径
 ```
 
 ### 启动命令
@@ -245,15 +245,15 @@ The verbs:
 
 General:
 
-	%v	the value in a default format
-		when printing structs, the plus flag (%+v) adds field names
-	%#v	a Go-syntax representation of the value
-	%T	a Go-syntax representation of the type of the value
-	%%	a literal percent sign; consumes no value
+    %v    the value in a default format
+        when printing structs, the plus flag (%+v) adds field names
+    %#v    a Go-syntax representation of the value
+    %T    a Go-syntax representation of the type of the value
+    %%    a literal percent sign; consumes no value
 
 Boolean:
 
-	%t	the word true or false
+    %t    the word true or false
 */
 package fmt
 ```
@@ -845,9 +845,9 @@ var Scripts = map[string]*RangeTable{
 ```
 // 匹配所有MARKER(uid)格式的注释，再过滤BUG开头的
 var (
-	noteMarker    = `([A-Z][A-Z]+)\(([^)]+)\):?`                // MARKER(uid), MARKER at least 2 chars, uid at least 1 char
-	noteMarkerRx  = lazyregexp.New(`^[ \t]*` + noteMarker)      // MARKER(uid) at text start
-	noteCommentRx = lazyregexp.New(`^/[/*][ \t]*` + noteMarker) // MARKER(uid) at comment start
+    noteMarker    = `([A-Z][A-Z]+)\(([^)]+)\):?`                // MARKER(uid), MARKER at least 2 chars, uid at least 1 char
+    noteMarkerRx  = lazyregexp.New(`^[ \t]*` + noteMarker)      // MARKER(uid) at text start
+    noteCommentRx = lazyregexp.New(`^/[/*][ \t]*` + noteMarker) // MARKER(uid) at comment start
 )
 ```
 
@@ -866,20 +866,20 @@ var (
 // Deprecated: The rule Title uses for word boundaries does not handle Unicode
 // punctuation properly. Use golang.org/x/text/cases instead.
 func Title(s []byte) []byte {
-	// Use a closure here to remember state.
-	// Hackish but effective. Depends on Map scanning in order and calling
-	// the closure once per rune.
-	prev := ' '
-	return Map(
-		func(r rune) rune {
-			if isSeparator(prev) {
-				prev = r
-				return unicode.ToTitle(r)
-			}
-			prev = r
-			return r
-		},
-		s)
+    // Use a closure here to remember state.
+    // Hackish but effective. Depends on Map scanning in order and calling
+    // the closure once per rune.
+    prev := ' '
+    return Map(
+        func(r rune) rune {
+            if isSeparator(prev) {
+                prev = r
+                return unicode.ToTitle(r)
+            }
+            prev = r
+            return r
+        },
+        s)
 }
 ```
 
@@ -924,10 +924,10 @@ func ExampleBar_Qux_two()
 与 `godoc` 命令不同，该命令用于在命令行上查看源码的文档
 
 ```
-go doc 				// 输出当前目录下的包文档
-go doc fmt 			// 查看fmt包的文档
-go doc fmt Printf 	// 查看fmt包里的Printf函数的文档
-godoc os File  		// 查看os包里File结构的文档
+go doc                 // 输出当前目录下的包文档
+go doc fmt             // 查看fmt包的文档
+go doc fmt Printf     // 查看fmt包里的Printf函数的文档
+godoc os File          // 查看os包里File结构的文档
 go doc fmt Printf Println // 查看包内多个标识符
 ```
 
