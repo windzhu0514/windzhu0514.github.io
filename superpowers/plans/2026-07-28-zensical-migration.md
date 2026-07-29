@@ -37,7 +37,7 @@
 
 **Interfaces:**
 - Consumes: `docs/` 中的 Markdown、Logo、Favicon 和 `stylesheets/extra.css`。
-- Produces: `zensical build --clean` 可读取的唯一配置，以及包含全部现有文章的显式导航。
+- Produces: `zensical build --clean` 可读取的唯一配置，以及仅包含当前 Git HEAD 已提交文章的显式导航。
 
 - [ ] **Step 1: 验证迁移前配置契约不成立**
 
@@ -74,7 +74,6 @@ nav = [
     "blog/posts/multiple-git-account.md",
     "blog/posts/prometheus-guide.md",
     "blog/posts/use-windows-as-linux.md",
-    "blog/posts/uuid.md",
     "blog/posts/website-caddy-hugo-filebrowser.md",
   ] },
   { "关于我" = "about.md" },
@@ -160,17 +159,15 @@ zensical build --clean
 
 Expected: exit code 0，输出包含 `Build finished` 和 `No issues found`。
 
-- [ ] **Step 5: 验证关键主题和内容产物**
+- [ ] **Step 5: 验证关键主题和静态资源产物**
 
 Run:
 
 ```bash
 test -f site/index.html &&
   test -f site/blog/index.html &&
-  test -f site/blog/posts/uuid/index.html &&
   test -f site/assets/logo.png &&
-  test -f site/stylesheets/extra.css &&
-  rg -q 'blog/posts/uuid/' site/index.html
+  test -f site/stylesheets/extra.css
 ```
 
 Expected: PASS with exit code 0。
@@ -316,7 +313,7 @@ exit "$failed"
 
 Expected: exit code 0，且没有 `missing:` 输出。
 
-- [ ] **Step 3: 验证导航覆盖全部博客文章**
+- [ ] **Step 3: 验证导航仅覆盖当前 Git HEAD 已提交的文章**
 
 Run:
 
@@ -328,7 +325,7 @@ while IFS= read -r source; do
     printf 'missing navigation entry: %s\n' "$slug"
     failed=1
   fi
-done < <(find docs/blog/posts -type f -name '*.md' -print)
+done < <(git ls-tree -r --name-only HEAD -- docs/blog/posts | rg '\.md$')
 exit "$failed"
 ```
 
