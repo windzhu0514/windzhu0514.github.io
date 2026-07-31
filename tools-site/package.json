@@ -1,0 +1,13 @@
+{
+  "name": "bilingual-everyday-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/calculators.test.js && node tests/site-build.test.js",
+    "serve": "node scripts/serve.js",
+    "build": "node scripts/build.js",
+    "check": "node scripts/check.js"
+  },
+  "devDependencies": {}
+}

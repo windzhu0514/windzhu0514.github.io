@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="yi-horizontal"><rect x="18" y="66" width="46" height="9" rx="2.5"/></clipPath>
+    <clipPath id="du-top-dot"><rect x="73" y="32" width="19" height="13" rx="2"/></clipPath>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="#f8faf9"/>
+  <text x="60" y="70" text-anchor="middle" dominant-baseline="middle" fill="#17202a" font-size="43" font-weight="400" letter-spacing="1" font-family="LiSu, STLiti, FZLiShu-S01, KaiTi, STKaiti, serif">异度</text>
+  <text x="60" y="70" text-anchor="middle" dominant-baseline="middle" fill="#b72a20" font-size="43" font-weight="400" letter-spacing="1" font-family="LiSu, STLiti, FZLiShu-S01, KaiTi, STKaiti, serif" clip-path="url(#yi-horizontal)">异度</text>
+  <text x="60" y="70" text-anchor="middle" dominant-baseline="middle" fill="#b72a20" font-size="43" font-weight="400" letter-spacing="1" font-family="LiSu, STLiti, FZLiShu-S01, KaiTi, STKaiti, serif" clip-path="url(#du-top-dot)">异度</text>
+  <g fill="#17202a" opacity="0.58" clip-path="url(#yi-horizontal)">
+    <path d="M22.5 67.7 H28.4" stroke="#17202a" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M42.0 73.0 H47.8" stroke="#17202a" stroke-width="1.1" stroke-linecap="round"/>
+    <circle cx="57.2" cy="69.0" r="1.1"/>
+  </g>
+  <g fill="#17202a" opacity="0.54" clip-path="url(#du-top-dot)">
+    <circle cx="77.4" cy="34.5" r="1.2"/>
+    <path d="M82.2 41.5 H87.1" stroke="#17202a" stroke-width="1" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(3 98 98)">
+    <path d="M88.6 88.8 C91.4 88.2, 94.8 88.6, 98.0 88.4 C101.0 88.1, 104.9 88.5, 107.6 89.2 C108.2 92.0, 107.8 95.1, 108.1 98.2 C108.3 101.2, 107.9 104.7, 107.1 107.2 C104.4 107.8, 101.2 107.4, 98.0 107.6 C94.9 107.8, 91.4 107.3, 88.8 106.7 C88.1 103.9, 88.6 100.9, 88.4 97.7 C88.2 94.7, 88.0 91.4, 88.6 88.8 Z" fill="#b72a20"/>
+    <circle cx="91.3" cy="91.7" r="1" fill="#f8faf9" opacity="0.42"/>
+    <circle cx="106.1" cy="96.5" r="1.2" fill="#f8faf9" opacity="0.52"/>
+    <circle cx="97.4" cy="107.0" r="0.9" fill="#f8faf9" opacity="0.35"/>
+  </g>
+</svg>

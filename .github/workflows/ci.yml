@@ -25,6 +25,16 @@ jobs:
           python-version: 3.x
       - run: pip install zensical==0.0.51
       - run: zensical build --clean
+      - uses: actions/setup-node@v3
+        with:
+          node-version: '20'
+      - name: Build and merge Tools
+        run: |
+          cd tools-site
+          node scripts/build.js
+          mkdir -p ../site/tools
+          cp -r dist/* ../site/tools/
+          rm -rf ../site/tools/server
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

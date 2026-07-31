@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc></url>
+  <url><loc>/calculators/bmi/</loc></url>
+  <url><loc>/calculators/mortgage/</loc></url>
+  <url><loc>/calculators/compound-interest/</loc></url>
+  <url><loc>/time/date-difference/</loc></url>
+  <url><loc>/time/countdown-timer/</loc></url>
+  <url><loc>/time/age-calculator/</loc></url>
+  <url><loc>/text/word-counter/</loc></url>
+  <url><loc>/developer/json-formatter/</loc></url>
+  <url><loc>/converters/length-unit-converter/</loc></url>
+  <url><loc>/images/image-compressor/</loc></url>
+</urlset>

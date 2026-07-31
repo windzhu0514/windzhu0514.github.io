@@ -1,0 +1,115 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#17202a" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .bg { fill: #f6f8fb; }
+      .title { font-family: Inter, "Microsoft YaHei", sans-serif; font-size: 42px; font-weight: 850; fill: #17202a; }
+      .sub { font-family: Inter, "Microsoft YaHei", sans-serif; font-size: 18px; fill: #687385; }
+      .card { fill: #ffffff; stroke: #dfe6ee; stroke-width: 1; filter: url(#shadow); }
+      .name { font-family: Inter, "Microsoft YaHei", sans-serif; font-size: 21px; font-weight: 800; fill: #17202a; }
+      .desc { font-family: Inter, "Microsoft YaHei", sans-serif; font-size: 15px; fill: #687385; }
+      .icon-bg { fill: #f8faf9; stroke: #e2e8f0; stroke-width: 1; }
+      .icon-bg-ink { fill: #17202a; stroke: #243241; stroke-width: 1; }
+      .text-main { fill: #17202a; text-anchor: middle; dominant-baseline: middle; }
+      .text-main-light { fill: #f8faf9; text-anchor: middle; dominant-baseline: middle; }
+      .text-red { fill: #b72a20; text-anchor: middle; dominant-baseline: middle; }
+      .preview-small { fill: #17202a; text-anchor: middle; dominant-baseline: middle; }
+      .preview-small-light { fill: #f8faf9; text-anchor: middle; dominant-baseline: middle; }
+      .preview-red { fill: #b72a20; text-anchor: middle; dominant-baseline: middle; }
+      .rough-dark { fill: #17202a; stroke: #17202a; stroke-linecap: round; opacity: 0.56; }
+      .rough-light { fill: #f8faf9; stroke: #f8faf9; stroke-linecap: round; opacity: 0.62; }
+      .corner-seal { fill: #b72a20; }
+      .corner-seal-hole { fill: #f8faf9; opacity: 0.55; }
+      .corner-seal-hole-dark { fill: #17202a; opacity: 0.55; }
+      .lishu { font-family: LiSu, STLiti, FZLiShu-S01, KaiTi, STKaiti, serif; font-weight: 400; }
+    </style>
+
+    <clipPath id="clip-large-a"><rect x="86" y="120" width="61" height="12" rx="3"/><rect x="167" y="72" width="25" height="17" rx="3"/></clipPath>
+    <clipPath id="clip-small-a"><rect x="132" y="248" width="18" height="3.2" rx="1"/><rect x="155" y="236" width="7" height="5" rx="1"/></clipPath>
+    <clipPath id="clip-large-b"><rect x="89" y="121" width="55" height="9" rx="2"/><rect x="169" y="73" width="21" height="14" rx="2"/></clipPath>
+    <clipPath id="clip-small-b"><rect x="133" y="248.4" width="16" height="2.4" rx="1"/><rect x="155.2" y="236.2" width="6" height="4.2" rx="1"/></clipPath>
+  </defs>
+
+  <rect class="bg" width="1440" height="720"/>
+  <circle cx="1290" cy="70" r="210" fill="#e8f7f5" opacity="0.7"/>
+  <text class="title" x="72" y="88">异度 favicon 印泥质感统一</text>
+  <text class="sub" x="72" y="126">“异”横笔、“度”点笔和右下印章都使用粗糙朱砂印泥质感。</text>
+
+  <g transform="translate(72 178)">
+    <rect class="card" x="0" y="0" width="300" height="360" rx="18"/>
+    <rect class="icon-bg" x="66" y="38" width="168" height="168" rx="32"/>
+    <text class="text-main lishu" x="150" y="124" font-size="58" letter-spacing="1">异度</text>
+    <text class="text-red lishu" x="150" y="124" font-size="58" letter-spacing="1" clip-path="url(#clip-large-a)">异度</text>
+    <g class="rough-dark" clip-path="url(#clip-large-a)">
+      <path d="M92 123 H102" stroke-width="1.8"/><path d="M127 129 H136" stroke-width="1.5"/><circle cx="142" cy="124" r="1.5"/>
+      <circle cx="174" cy="76" r="1.8"/><path d="M180 85 H188" stroke-width="1.5"/>
+    </g>
+    <path class="corner-seal" d="M197.6 168.8 C200.4 168.2, 203.8 168.6, 207.0 168.4 C210.0 168.1, 213.9 168.5, 216.6 169.2 C217.2 172.0, 216.8 175.1, 217.1 178.2 C217.3 181.2, 216.9 184.7, 216.1 187.2 C213.4 187.8, 210.2 187.4, 207.0 187.6 C203.9 187.8, 200.4 187.3, 197.8 186.7 C197.1 183.9, 197.6 180.9, 197.4 177.7 C197.2 174.7, 197.0 171.4, 197.6 168.8 Z"/>
+    <circle class="corner-seal-hole" cx="200.3" cy="171.7" r="1"/><circle class="corner-seal-hole" cx="215.1" cy="176.5" r="1.2"/><circle class="corner-seal-hole" cx="206.4" cy="187.0" r="0.9"/>
+    <rect class="icon-bg" x="128" y="226" width="44" height="44" rx="10"/>
+    <text class="preview-small lishu" x="150" y="249" font-size="15" letter-spacing="0">异度</text>
+    <text class="preview-red lishu" x="150" y="249" font-size="15" letter-spacing="0" clip-path="url(#clip-small-a)">异度</text>
+    <g class="rough-dark" clip-path="url(#clip-small-a)"><path d="M134 249 H138" stroke-width="0.55"/><circle cx="147" cy="249.3" r="0.35"/><circle cx="157" cy="237.2" r="0.35"/></g>
+    <text class="name" x="24" y="310">方案 C：白底印泥质感</text>
+    <text class="desc" x="24" y="338">红色笔画与印章统一为断墨感。</text>
+  </g>
+
+  <g transform="translate(402 178)">
+    <rect class="card" x="0" y="0" width="300" height="360" rx="18"/>
+    <rect class="icon-bg-ink" x="66" y="38" width="168" height="168" rx="30"/>
+    <text class="text-main-light lishu" x="150" y="124" font-size="58" letter-spacing="0.5">异度</text>
+    <text class="text-red lishu" x="150" y="124" font-size="58" letter-spacing="0.5" clip-path="url(#clip-large-a)">异度</text>
+    <g class="rough-light" clip-path="url(#clip-large-a)">
+      <path d="M92 123 H102" stroke-width="1.8"/><path d="M127 129 H136" stroke-width="1.5"/><circle cx="142" cy="124" r="1.5"/>
+      <circle cx="174" cy="76" r="1.8"/><path d="M180 85 H188" stroke-width="1.5"/>
+    </g>
+    <path class="corner-seal" d="M197.6 168.8 C200.4 168.2, 203.8 168.6, 207.0 168.4 C210.0 168.1, 213.9 168.5, 216.6 169.2 C217.2 172.0, 216.8 175.1, 217.1 178.2 C217.3 181.2, 216.9 184.7, 216.1 187.2 C213.4 187.8, 210.2 187.4, 207.0 187.6 C203.9 187.8, 200.4 187.3, 197.8 186.7 C197.1 183.9, 197.6 180.9, 197.4 177.7 C197.2 174.7, 197.0 171.4, 197.6 168.8 Z"/>
+    <circle class="corner-seal-hole-dark" cx="200.3" cy="171.7" r="1"/><circle class="corner-seal-hole-dark" cx="215.1" cy="176.5" r="1.2"/><circle class="corner-seal-hole-dark" cx="206.4" cy="187.0" r="0.9"/>
+    <rect class="icon-bg-ink" x="128" y="226" width="44" height="44" rx="10"/>
+    <text class="preview-small-light lishu" x="150" y="249" font-size="15" letter-spacing="0">异度</text>
+    <text class="preview-red lishu" x="150" y="249" font-size="15" letter-spacing="0" clip-path="url(#clip-small-a)">异度</text>
+    <g class="rough-light" clip-path="url(#clip-small-a)"><path d="M134 249 H138" stroke-width="0.55"/><circle cx="147" cy="249.3" r="0.35"/><circle cx="157" cy="237.2" r="0.35"/></g>
+    <text class="name" x="24" y="310">方案 C3：墨底印泥质感</text>
+    <text class="desc" x="24" y="338">缺墨处露出白色字形。</text>
+  </g>
+
+  <g transform="translate(732 178)">
+    <rect class="card" x="0" y="0" width="300" height="360" rx="18"/>
+    <rect class="icon-bg" x="66" y="38" width="168" height="168" rx="32"/>
+    <text class="text-main lishu" x="150" y="124" font-size="58" letter-spacing="1">异度</text>
+    <text class="text-red lishu" x="150" y="124" font-size="58" letter-spacing="1" clip-path="url(#clip-large-b)">异度</text>
+    <g class="rough-dark" clip-path="url(#clip-large-b)">
+      <path d="M94 123 H101" stroke-width="1.4"/><path d="M124 127 H132" stroke-width="1.2"/><circle cx="140" cy="124" r="1.2"/>
+      <circle cx="175" cy="76" r="1.4"/>
+    </g>
+    <path class="corner-seal" d="M199.2 170.2 C201.4 169.8, 204.3 170.1, 206.9 170.0 C209.3 169.8, 212.4 170.2, 214.6 170.7 C215.0 173.0, 214.7 175.5, 214.9 178.0 C215.1 180.5, 214.8 183.2, 214.2 185.2 C212.0 185.7, 209.5 185.4, 206.9 185.6 C204.4 185.7, 201.6 185.3, 199.4 184.8 C198.9 182.6, 199.3 180.1, 199.1 177.6 C198.9 175.1, 198.7 172.4, 199.2 170.2 Z"/>
+    <circle class="corner-seal-hole" cx="201.6" cy="172.8" r="0.8"/><circle class="corner-seal-hole" cx="213.8" cy="176.8" r="1"/>
+    <rect class="icon-bg" x="128" y="226" width="44" height="44" rx="10"/>
+    <text class="preview-small lishu" x="150" y="249" font-size="15" letter-spacing="0">异度</text>
+    <text class="preview-red lishu" x="150" y="249" font-size="15" letter-spacing="0" clip-path="url(#clip-small-b)">异度</text>
+    <g class="rough-dark" clip-path="url(#clip-small-b)"><path d="M135 249 H138" stroke-width="0.5"/><circle cx="146" cy="249.2" r="0.3"/><circle cx="157" cy="237.3" r="0.3"/></g>
+    <text class="name" x="24" y="310">方案 C4：白底小印泥</text>
+    <text class="desc" x="24" y="338">更克制，适合小尺寸。</text>
+  </g>
+
+  <g transform="translate(1062 178)">
+    <rect class="card" x="0" y="0" width="300" height="360" rx="18"/>
+    <rect class="icon-bg-ink" x="66" y="38" width="168" height="168" rx="30"/>
+    <text class="text-main-light lishu" x="150" y="124" font-size="58" letter-spacing="0.5">异度</text>
+    <text class="text-red lishu" x="150" y="124" font-size="58" letter-spacing="0.5" clip-path="url(#clip-large-b)">异度</text>
+    <g class="rough-light" clip-path="url(#clip-large-b)">
+      <path d="M94 123 H101" stroke-width="1.4"/><path d="M124 127 H132" stroke-width="1.2"/><circle cx="140" cy="124" r="1.2"/>
+      <circle cx="175" cy="76" r="1.4"/>
+    </g>
+    <path class="corner-seal" d="M199.2 170.2 C201.4 169.8, 204.3 170.1, 206.9 170.0 C209.3 169.8, 212.4 170.2, 214.6 170.7 C215.0 173.0, 214.7 175.5, 214.9 178.0 C215.1 180.5, 214.8 183.2, 214.2 185.2 C212.0 185.7, 209.5 185.4, 206.9 185.6 C204.4 185.7, 201.6 185.3, 199.4 184.8 C198.9 182.6, 199.3 180.1, 199.1 177.6 C198.9 175.1, 198.7 172.4, 199.2 170.2 Z"/>
+    <circle class="corner-seal-hole-dark" cx="201.6" cy="172.8" r="0.8"/><circle class="corner-seal-hole-dark" cx="213.8" cy="176.8" r="1"/>
+    <rect class="icon-bg-ink" x="128" y="226" width="44" height="44" rx="10"/>
+    <text class="preview-small-light lishu" x="150" y="249" font-size="15" letter-spacing="0">异度</text>
+    <text class="preview-red lishu" x="150" y="249" font-size="15" letter-spacing="0" clip-path="url(#clip-small-b)">异度</text>
+    <g class="rough-light" clip-path="url(#clip-small-b)"><path d="M135 249 H138" stroke-width="0.5"/><circle cx="146" cy="249.2" r="0.3"/><circle cx="157" cy="237.3" r="0.3"/></g>
+    <text class="name" x="24" y="310">方案 C5：墨底小印泥</text>
+    <text class="desc" x="24" y="338">黑底小尺寸版本。</text>
+  </g>
+</svg>
