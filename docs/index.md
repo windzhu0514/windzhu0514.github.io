@@ -121,7 +121,8 @@ hide:
 
     ---
 
-    [创建和分享漂亮的源代码图片]()
+    [创建和分享漂亮的源代码图片](https://carbon.now.sh/)
+
 -   :material-draw: __removebg__
 
     ---

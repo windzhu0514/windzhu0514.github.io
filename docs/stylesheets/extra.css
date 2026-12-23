@@ -1,3 +1,21 @@
 .md-typeset .grid {
-    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr))
-  }
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+/* WeChat Publisher Custom Tags */
+.wechat-bg-yellow { background-color: #fff9c4; padding: 0 4px; border-radius: 2px; }
+.wechat-bg-blue { background-color: #e3f2fd; padding: 0 4px; border-radius: 2px; }
+.wechat-bg-pink { background-color: #fce4ec; padding: 0 4px; border-radius: 2px; }
+.wechat-bg-green { background-color: #e8f5e9; padding: 0 4px; border-radius: 2px; }
+.wechat-text-red { color: #d32f2f; font-weight: bold; }
+.wechat-text-blue { color: #1976d2; font-weight: bold; }
+.wechat-text-orange { color: #f57c00; font-weight: bold; }
+.wechat-divider { text-align: center; color: #9e9e9e; margin: 2rem 0; font-size: 1.2rem; letter-spacing: 2px; }
+
+[data-md-color-scheme="slate"] .wechat-bg-yellow { background-color: rgba(255, 213, 79, 0.22); color: #ffe082; }
+[data-md-color-scheme="slate"] .wechat-bg-blue { background-color: rgba(100, 181, 246, 0.22); color: #90caf9; }
+[data-md-color-scheme="slate"] .wechat-bg-pink { background-color: rgba(240, 98, 146, 0.22); color: #f48fb1; }
+[data-md-color-scheme="slate"] .wechat-bg-green { background-color: rgba(129, 199, 132, 0.22); color: #a5d6a7; }
+[data-md-color-scheme="slate"] .wechat-text-red { color: #ef5350; }
+[data-md-color-scheme="slate"] .wechat-text-blue { color: #64b5f6; }
+[data-md-color-scheme="slate"] .wechat-text-orange { color: #ffb74d; }
