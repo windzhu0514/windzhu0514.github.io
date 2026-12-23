@@ -31,7 +31,6 @@ categories: ["markdown"]
 
 ## 2. 图片与链接
 
-![](index_files/1024x0_1_q87_autohomecar__wKgFU1nx0H6AHpeYAAcip5YkpTE212.jpg)
 图片:
 ![leanote](http://leanote.com/images/logo/leanote_icon_blue.png)
 链接:
