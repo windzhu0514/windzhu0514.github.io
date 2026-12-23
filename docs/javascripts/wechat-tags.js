@@ -44,7 +44,6 @@
         const contentAreas = document.querySelectorAll('.md-typeset');
         contentAreas.forEach(contentArea => {
             if (contentArea && !contentArea.dataset.wechatParsed) {
-                console.log("WeChat tags parser running on element:", contentArea.tagName);
                 contentArea.dataset.wechatParsed = "true";
                 processNode(contentArea);
             }

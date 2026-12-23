@@ -11,6 +11,7 @@ nav = [
     "blog/index.md",
   ] },
   { "专栏" = "series/index.md" },
+  { "工具" = "toolbox/index.md" },
   { "关于我" = "about.md" },
 ]
 
@@ -28,7 +29,6 @@ features = [
   "navigation.instant.progress",
   "navigation.tracking",
   "navigation.path",
-  "navigation.footer",
   "toc.follow",
   "search.suggest",
   "search.highlight",
@@ -42,6 +42,7 @@ features = [
 media = "(prefers-color-scheme: light)"
 scheme = "default"
 primary = "white"
+accent = "teal"
 toggle.icon = "material/brightness-7"
 toggle.name = "切换到暗色模式"
 
@@ -49,6 +50,7 @@ toggle.name = "切换到暗色模式"
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
 primary = "black"
+accent = "teal"
 toggle.icon = "material/brightness-4"
 toggle.name = "切换到亮色模式"
 
@@ -66,6 +68,7 @@ link = "https://github.com/windzhu0514"
 [project.plugins.search]
 
 [project.plugins.blog]
+authors = false
 post_date_format = "full"
 post_url_format = "{file}"
 post_readtime = true
